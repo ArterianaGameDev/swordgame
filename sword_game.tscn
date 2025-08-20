@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://cnr1tnk5d32a"]
+
+[ext_resource type="Texture2D" uid="uid://c6li77jn6fw2u" path="res://SwordGameLevel1Room1.png" id="1_6iquv"]
+
+[node name="SwordGameLevel1Room1" type="Sprite2D"]
+position = Vector2(809, 324.5)
+scale = Vector2(0.998462, 0.998462)
+texture = ExtResource("1_6iquv")
